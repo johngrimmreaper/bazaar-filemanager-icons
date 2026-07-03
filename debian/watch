@@ -1,0 +1,2 @@
+version=4
+opts=filenamemangle=s/.+\/v?([0-9][^\/]*).tar.gz/bazaar-filemanager-icons-$1.tar.gz/   https://github.com/johngrimmreaper/bazaar-filemanager-icons/tags .*/v?([0-9][^/]*)\.tar\.gz

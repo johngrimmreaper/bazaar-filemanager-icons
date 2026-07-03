@@ -1,0 +1,62 @@
+Source: bazaar-filemanager-icons
+Section: utils
+Priority: optional
+Maintainer: Reaper <JohnGrimmReaper@disroot.org>
+Build-Depends: debhelper-compat (= 13), python3
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://github.com/johngrimmreaper/bazaar-filemanager-icons
+Vcs-Browser: https://github.com/johngrimmreaper/bazaar-filemanager-icons
+Vcs-Git: https://github.com/johngrimmreaper/bazaar-filemanager-icons.git
+
+Package: bazaar-filemanager-icons-common
+Architecture: all
+Multi-Arch: foreign
+Depends: hicolor-icon-theme, ${misc:Depends}
+Description: common files for Bazaar/Breezy file-manager emblems
+ This package provides common icon assets and pure Python status helpers for
+ lightweight Bazaar/Breezy emblem extensions.
+ .
+ Install one of the file-manager-specific packages to enable the extension.
+
+Package: nemo-bazaar-filemanager-icons
+Architecture: all
+Depends:
+ bazaar-filemanager-icons-common (= ${binary:Version}),
+ brz | bzr,
+ nemo,
+ nemo-python,
+ python3,
+ python3-gi,
+ ${misc:Depends}
+Description: Bazaar/Breezy status emblems for Nemo
+ This package adds lightweight Bazaar/Breezy working-tree status emblems to the
+ Nemo file manager.
+
+Package: caja-bazaar-filemanager-icons
+Architecture: all
+Depends:
+ bazaar-filemanager-icons-common (= ${binary:Version}),
+ brz | bzr,
+ caja,
+ python3,
+ python3-caja,
+ python3-gi,
+ ${misc:Depends}
+Description: Bazaar/Breezy status emblems for Caja
+ This package adds lightweight Bazaar/Breezy working-tree status emblems to the
+ Caja file manager.
+
+Package: nautilus-bazaar-filemanager-icons
+Architecture: all
+Depends:
+ bazaar-filemanager-icons-common (= ${binary:Version}),
+ brz | bzr,
+ nautilus,
+ python3,
+ python3-gi,
+ python3-nautilus,
+ ${misc:Depends}
+Description: Bazaar/Breezy status emblems for Nautilus
+ This package adds lightweight Bazaar/Breezy working-tree status emblems to the
+ Nautilus file manager.
