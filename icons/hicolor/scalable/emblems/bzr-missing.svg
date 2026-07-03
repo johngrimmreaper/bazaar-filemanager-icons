@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect x="6" y="6" width="52" height="52" rx="12" fill="#6a1b9a"/>
+  <rect x="10" y="10" width="44" height="44" rx="9" fill="none" stroke="#111111" stroke-opacity="0.25" stroke-width="3"/>
+  <text x="32" y="28" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">BZR</text>
+  <text x="32" y="48" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">!</text>
+</svg>
