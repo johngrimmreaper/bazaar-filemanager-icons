@@ -1,0 +1,14 @@
+# bazaar-filemanager-icons authors
+
+## Bazaar/Breezy adaptation and Debian packaging
+
+Reaper <JohnGrimmReaper@disroot.org>
+
+## Inspiration and original architecture credit
+
+This project is inspired by Chris Billington's git-nautilus-icons project.
+The overall idea is intentionally similar: provide simple source-control
+emblems for Linux file managers without a large Tortoise-style integration.
+
+The code in this repository is an independent Bazaar/Breezy-oriented
+implementation and uses original SVG emblem artwork.
